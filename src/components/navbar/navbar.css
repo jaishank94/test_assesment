@@ -1,0 +1,858 @@
+/* Bootstrap Override - Highest Priority */
+.navbar.navbar-expand-lg {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Force Navbar Backgrounds */
+.navbar-custom.navbar-dark,
+.navbar.navbar-custom.navbar-dark,
+.navbar-expand-lg.navbar-custom.navbar-dark,
+navbar.navbar-expand-lg.navbar-custom.navbar-dark {
+  background-color: rgba(18, 20, 32, 0.95) !important;
+  background: rgba(18, 20, 32, 0.95) !important;
+}
+
+.navbar-custom.navbar-light,
+.navbar.navbar-custom.navbar-light,
+.navbar-expand-lg.navbar-custom.navbar-light,
+navbar.navbar-expand-lg.navbar-custom.navbar-light {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Navbar Base Styles */
+.navbar-custom {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1030;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+/* Force dark theme background */
+.navbar-custom.navbar-dark,
+.navbar.navbar-custom.navbar-dark {
+  background-color: rgba(18, 20, 32, 0.95) !important;
+  background: rgba(18, 20, 32, 0.95) !important;
+}
+
+/* Force light theme background */
+.navbar-custom.navbar-light,
+.navbar.navbar-custom.navbar-light {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+.navbar-custom.scrolled {
+  border-bottom-color: var(--border-color);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.navbar-custom.scrolled.navbar-light {
+  background: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-custom.scrolled.navbar-dark {
+  background-color: rgba(18, 20, 32, 0.98) !important;
+  background: rgba(18, 20, 32, 0.98) !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Override Bootstrap default navbar styles */
+.navbar-expand-lg.navbar-custom {
+  background-color: transparent;
+}
+
+.navbar-expand-lg.navbar-custom.navbar-dark {
+  background-color: rgba(18, 20, 32, 0.95) !important;
+}
+
+.navbar-expand-lg.navbar-custom.navbar-light {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Brand Logo */
+.brand-logo {
+  transition: transform 0.3s ease;
+}
+
+.brand-logo:hover {
+  transform: scale(1.05);
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  transition: filter 0.3s ease;
+}
+
+.navbar-dark .logo {
+  filter: none;
+  opacity: 1;
+}
+
+.navbar-light .logo {
+  filter: brightness(0) saturate(100%) invert(21%) sepia(12%) saturate(1034%) hue-rotate(203deg) brightness(95%) contrast(85%);
+  opacity: 0.9;
+}
+
+/* Navigation Links */
+.navbar-nav-custom .nav-link-custom {
+  color: var(--text-primary);
+  letter-spacing: 0.3px;
+  font-weight: 500;
+  position: relative;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+}
+
+.navbar-dark .navbar-nav-custom .nav-link-custom {
+  color: #ffffff;
+}
+
+.navbar-light .navbar-nav-custom .nav-link-custom {
+  color: #495057;
+}
+
+.navbar-nav-custom .nav-link-custom:hover {
+  color: var(--text-secondary);
+  background: rgba(102, 126, 234, 0.1);
+  transform: translateY(-1px);
+}
+
+.navbar-nav-custom .nav-link-custom::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar-nav-custom .nav-link-custom:hover::after {
+  width: 80%;
+}
+
+/* Mobile Controls */
+.mobile-controls {
+  gap: 0.5rem;
+}
+
+.mobile-controls .notification-icon {
+  padding: 0.25rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.mobile-controls .notification-icon:hover {
+  background: rgba(102, 126, 234, 0.1);
+}
+
+/* Navbar Toggle */
+.navbar-toggler {
+  border: none;
+  padding: 0.5rem;
+  position: relative;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.25);
+  outline: none;
+}
+
+.navbar-dark .navbar-toggler {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-light .navbar-toggler {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.navbar-toggler:hover {
+  transform: scale(1.05);
+}
+
+/* Enhanced Navbar Toggler Icon */
+.navbar-toggler-icon {
+  background-image: none !important;
+  width: 25px;
+  height: 2px;
+  display: inline-block;
+  position: relative;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 2px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  left: 0;
+}
+
+/* Light theme toggler */
+.navbar-light .navbar-toggler-icon {
+  background-color: #495057 !important;
+}
+
+.navbar-light .navbar-toggler-icon::before,
+.navbar-light .navbar-toggler-icon::after {
+  background-color: #495057 !important;
+}
+
+/* Dark theme toggler */
+.navbar-dark .navbar-toggler-icon {
+  background-color: #ffffff !important;
+}
+
+.navbar-dark .navbar-toggler-icon::before,
+.navbar-dark .navbar-toggler-icon::after {
+  background-color: #ffffff !important;
+}
+
+.navbar-toggler-icon::before {
+  top: -6px;
+}
+
+.navbar-toggler-icon::after {
+  bottom: -6px;
+}
+
+/* Animated hamburger to X */
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+  background-color: transparent !important;
+}
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::before {
+  transform: rotate(45deg);
+  top: 0;
+}
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::after {
+  transform: rotate(-45deg);
+  bottom: 0;
+  top: 0;
+}
+
+/* Ensure toggler is visible on all screen sizes */
+.navbar-toggler {
+  border: 1px solid transparent !important;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.25) !important;
+  outline: none !important;
+}
+
+.navbar-dark .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.navbar-light .navbar-toggler {
+  border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Navbar Actions */
+.navbar-actions {
+  gap: 1rem;
+  align-items: center;
+}
+
+.separator-line {
+  display: inline-block;
+  width: 1px;
+  height: 24px;
+  background-color: var(--border-color);
+  margin-right: 1rem;
+  opacity: 0.5;
+}
+
+/* Notification Icon */
+.notification-icon {
+  position: relative;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.notification-icon:hover {
+  background: rgba(102, 126, 234, 0.1);
+  transform: scale(1.1);
+}
+
+.notification-icon .fa-heart {
+  color: var(--text-primary);
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.navbar-light .notification-icon .fa-heart {
+  color: #495057;
+}
+
+.navbar-dark .notification-icon .fa-heart {
+  color: #ffffff;
+}
+
+.navbar-light .notification-icon .fa-heart {
+  color: #495057;
+}
+
+.navbar-dark .notification-icon .fa-heart {
+  color: #ffffff;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
+  background: linear-gradient(135deg, #ff6b6b, #feca57);
+  border: 2px solid var(--bg-primary);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.navbar-light .notification-badge {
+  border-color: #ffffff;
+}
+
+.navbar-dark .notification-badge {
+  border-color: #121420;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Connect Wallet Button */
+.connect-wallet-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border: none !important;
+  border-radius: 25px !important;
+  padding: 8px 24px !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  letter-spacing: 0.3px;
+  margin-left: 1rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 10px rgba(102, 126, 234, 0.3);
+  position: relative;
+  overflow: hidden;
+  color: #ffffff !important;
+}
+
+.connect-wallet-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+  background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+}
+
+.connect-wallet-btn:active {
+  transform: translateY(0);
+}
+
+.connect-wallet-btn i {
+  transition: transform 0.3s ease;
+}
+
+.connect-wallet-btn:hover i {
+  transform: translateX(2px);
+}
+
+.connect-wallet-btn span,
+.connect-wallet-btn i {
+  color: #ffffff !important;
+}
+
+/* Mobile Collapse Backdrop */
+.navbar-collapse.show {
+  position: relative;
+  z-index: 1040;
+}
+
+.navbar-collapse.show::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: -1;
+  backdrop-filter: blur(2px);
+}
+
+.navbar-dark .navbar-collapse.show::before {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.navbar-light .navbar-collapse.show::before {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* Mobile Collapse Enhancements */
+.navbar-collapse.collapsing,
+.navbar-collapse.show {
+  position: relative;
+  z-index: 1040;
+}
+
+.navbar-dark .navbar-collapse.show {
+  background: rgba(18, 20, 32, 0.98) !important;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+.navbar-light .navbar-collapse.show {
+  background: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .separator-line {
+    margin-right: 0.5rem;
+  }
+  
+  .connect-wallet-btn {
+    margin-left: 0.5rem;
+    padding: 6px 20px;
+  }
+}
+
+@media (max-width: 992px) {
+  .navbar-custom {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+  
+  .navbar-collapse {
+    border-radius: 15px;
+    margin-top: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .navbar-dark .navbar-collapse {
+    background: rgba(18, 20, 32, 0.98) !important;
+    background-color: rgba(18, 20, 32, 0.98) !important;
+    border-color: #3d4467 !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+  }
+
+  .navbar-light .navbar-collapse {
+    background: rgba(255, 255, 255, 0.98) !important;
+    background-color: rgba(255, 255, 255, 0.98) !important;
+    border-color: #e9ecef !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+  }
+  
+  .navbar-dark .navbar-collapse {
+    background: rgba(18, 20, 32, 0.98) !important;
+    border-color: #3d4467;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  .navbar-light .navbar-collapse {
+    background: rgba(255, 255, 255, 0.98) !important;
+    border-color: #dee2e6;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+  
+  .navbar-dark .navbar-collapse {
+    background: rgba(18, 20, 32, 0.98);
+    border-color: #3d4467;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  .navbar-light .navbar-collapse {
+    background: rgba(255, 255, 255, 0.98);
+    border-color: #dee2e6;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+  
+  .navbar-nav-custom {
+    margin-bottom: 1rem;
+  }
+  
+  .navbar-nav-custom .nav-link-custom {
+    padding: 0.75rem 1rem;
+    margin: 0.25rem 0;
+    text-align: center;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+  }
+  
+  .navbar-dark .navbar-nav-custom .nav-link-custom {
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.05);
+  }
+  
+  .navbar-light .navbar-nav-custom .nav-link-custom {
+    color: #495057 !important;
+    background: rgba(0, 0, 0, 0.03);
+  }
+  
+  .navbar-dark .navbar-nav-custom .nav-link-custom:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff !important;
+  }
+  
+  .navbar-light .navbar-nav-custom .nav-link-custom:hover {
+    background: rgba(0, 0, 0, 0.05);
+    color: #212529 !important;
+  }
+  
+  .navbar-actions {
+    justify-content: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    gap: 1rem;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar-dark .navbar-actions {
+    border-top-color: #3d4467;
+  }
+
+  .navbar-light .navbar-actions {
+    border-top-color: #e9ecef;
+  }
+  
+  .navbar-dark .navbar-actions {
+    border-top-color: #3d4467;
+  }
+  
+  .navbar-light .navbar-actions {
+    border-top-color: #dee2e6;
+  }
+  
+  .separator-line {
+    display: none;
+  }
+  
+  .connect-wallet-btn {
+    display: block !important;
+    margin: 1rem auto 0 auto;
+    width: 100%;
+    max-width: 200px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    color: #ffffff !important;
+    padding: 12px 24px !important;
+    border-radius: 25px !important;
+    font-weight: 600 !important;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4) !important;
+  }
+  
+  .navbar-dark .connect-wallet-btn {
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  }
+  
+  .navbar-light .connect-wallet-btn {
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+    height: 35px;
+  }
+  
+  .navbar-custom {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+  
+  .mobile-controls {
+    gap: 0.5rem;
+    align-items: center;
+  }
+  
+  .notification-icon {
+    padding: 0.25rem;
+  }
+  
+  .notification-icon .fa-heart {
+    font-size: 16px;
+  }
+  
+  .navbar-dark .notification-icon {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+  }
+  
+  .navbar-light .notification-icon {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+  }
+  
+  /* Enhanced mobile toggler visibility */
+  .navbar-toggler {
+    padding: 8px 10px !important;
+    border-radius: 8px !important;
+    min-width: 40px;
+    min-height: 40px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .navbar-toggler-icon {
+    width: 22px !important;
+    height: 2px !important;
+  }
+  
+  .navbar-toggler:hover {
+    background-color: rgba(102, 126, 234, 0.1) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-collapse {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+  }
+  
+  .connect-wallet-btn {
+    font-size: 0.85rem;
+    padding: 8px 16px;
+  }
+}
+
+/* Force navbar background override - highest specificity */
+.navbar.navbar-expand-lg.navbar-custom.navbar-dark,
+nav.navbar.navbar-expand-lg.navbar-custom.navbar-dark {
+  background-color: rgba(18, 20, 32, 0.95) !important;
+  background: rgba(18, 20, 32, 0.95) !important;
+}
+
+/* Force modal/collapse background override */
+.navbar-dark .navbar-collapse,
+.navbar-dark .navbar-collapse.show,
+.navbar-dark .navbar-collapse.collapsing,
+.navbar.navbar-dark .navbar-collapse,
+.navbar.navbar-dark .navbar-collapse.show {
+  background: rgba(18, 20, 32, 0.98) !important;
+  background-color: rgba(18, 20, 32, 0.98) !important;
+}
+
+.navbar.navbar-expand-lg.navbar-custom.navbar-light,
+nav.navbar.navbar-expand-lg.navbar-custom.navbar-light {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Ensure navbar brand text color */
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .navbar-nav .nav-link {
+  color: #495057 !important;
+}
+
+/* Override Bootstrap's default collapse background */
+.collapse.navbar-collapse {
+  background: transparent !important;
+}
+
+.navbar-dark .collapse.navbar-collapse,
+.navbar-dark .collapse.navbar-collapse.show {
+  background: rgba(18, 20, 32, 0.98) !important;
+}
+
+.navbar-light .collapse.navbar-collapse,
+.navbar-light .collapse.navbar-collapse.show {
+  background: rgba(255, 255, 255, 0.98) !important;
+}
+
+/* Most aggressive override for gray background issue */
+.navbar-expand-lg .navbar-collapse,
+.navbar-expand-lg .navbar-collapse.show,
+.navbar-expand-lg .navbar-collapse.collapsing {
+  background: transparent !important;
+}
+
+.navbar-expand-lg.navbar-dark .navbar-collapse,
+.navbar-expand-lg.navbar-dark .navbar-collapse.show,
+.navbar-expand-lg.navbar-dark .navbar-collapse.collapsing {
+  background: rgba(18, 20, 32, 0.98) !important;
+  background-color: rgba(18, 20, 32, 0.98) !important;
+}
+
+.navbar-expand-lg.navbar-light .navbar-collapse,
+.navbar-expand-lg.navbar-light .navbar-collapse.show,
+.navbar-expand-lg.navbar-light .navbar-collapse.collapsing {
+  background: rgba(255, 255, 255, 0.98) !important;
+  background-color: rgba(255, 255, 255, 0.98) !important;
+}
+
+/* Custom collapse classes for absolute control */
+.custom-collapse.dark-collapse,
+.dark-collapse.navbar-collapse,
+.dark-collapse.navbar-collapse.show,
+.dark-collapse.navbar-collapse.collapsing {
+  background: rgba(18, 20, 32, 0.98) !important;
+  background-color: rgba(18, 20, 32, 0.98) !important;
+}
+
+.custom-collapse.light-collapse,
+.light-collapse.navbar-collapse,
+.light-collapse.navbar-collapse.show,
+.light-collapse.navbar-collapse.collapsing {
+  background: rgba(255, 255, 255, 0.98) !important;
+  background-color: rgba(255, 255, 255, 0.98) !important;
+}
+
+/* FINAL OVERRIDE - Maximum Specificity for Bootstrap */
+nav.navbar.navbar-expand-lg.bg-body-tertiary,
+nav.navbar.navbar-expand-lg,
+.navbar.navbar-expand-lg.bg-body-tertiary,
+.navbar.navbar-expand-lg {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Dark Mode Final Override */
+nav.navbar.navbar-expand-lg.navbar-custom.navbar-dark,
+.navbar.navbar-expand-lg.navbar-custom.navbar-dark,
+nav.navbar-expand-lg.navbar-custom.navbar-dark,
+.navbar-expand-lg.navbar-custom.navbar-dark {
+  background-color: rgba(18, 20, 32, 0.95) !important;
+  background: rgba(18, 20, 32, 0.95) !important;
+}
+
+/* Light Mode Final Override */
+nav.navbar.navbar-expand-lg.navbar-custom.navbar-light,
+.navbar.navbar-expand-lg.navbar-custom.navbar-light,
+nav.navbar-expand-lg.navbar-custom.navbar-light,
+.navbar-expand-lg.navbar-custom.navbar-light {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Data Attribute Overrides - Absolute Final */
+.navbar-custom[data-theme="dark"],
+nav.navbar-custom[data-theme="dark"],
+.navbar.navbar-custom[data-theme="dark"] {
+  background-color: rgba(18, 20, 32, 0.95) !important;
+  background: rgba(18, 20, 32, 0.95) !important;
+}
+
+.navbar-custom[data-theme="light"],
+nav.navbar-custom[data-theme="light"],
+.navbar.navbar-custom[data-theme="light"] {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* BOOTSTRAP NAVBAR COLLAPSE OVERRIDE - CRITICAL */
+/* Target Bootstrap's default bg-body-tertiary class */
+.navbar-collapse.bg-body-tertiary,
+.collapse.navbar-collapse.bg-body-tertiary,
+div.collapse.navbar-collapse {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Force dark mode collapse background */
+.navbar-dark .navbar-collapse,
+.navbar-dark .collapse.navbar-collapse,
+.navbar-dark div.collapse.navbar-collapse,
+.navbar.navbar-dark .navbar-collapse,
+.navbar.navbar-dark .collapse.navbar-collapse,
+.navbar-expand-lg.navbar-dark .navbar-collapse,
+.navbar-expand-lg.navbar-dark .collapse.navbar-collapse {
+  background-color: rgba(18, 20, 32, 0.98) !important;
+  background: rgba(18, 20, 32, 0.98) !important;
+}
+
+/* Force light mode collapse background */
+.navbar-light .navbar-collapse,
+.navbar-light .collapse.navbar-collapse,
+.navbar-light div.collapse.navbar-collapse,
+.navbar.navbar-light .navbar-collapse,
+.navbar.navbar-light .collapse.navbar-collapse,
+.navbar-expand-lg.navbar-light .navbar-collapse,
+.navbar-expand-lg.navbar-light .collapse.navbar-collapse {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  background: rgba(255, 255, 255, 0.98) !important;
+}
+
+/* Bootstrap 5 specific overrides */
+.navbar-expand-lg .navbar-collapse.show,
+.navbar-expand-lg .navbar-collapse.collapsing,
+.navbar-expand-lg .collapse.navbar-collapse.show,
+.navbar-expand-lg .collapse.navbar-collapse.collapsing {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.navbar-expand-lg.navbar-dark .navbar-collapse.show,
+.navbar-expand-lg.navbar-dark .navbar-collapse.collapsing,
+.navbar-expand-lg.navbar-dark .collapse.navbar-collapse.show,
+.navbar-expand-lg.navbar-dark .collapse.navbar-collapse.collapsing {
+  background: rgba(18, 20, 32, 0.98) !important;
+  background-color: rgba(18, 20, 32, 0.98) !important;
+}
+
+.navbar-expand-lg.navbar-light .navbar-collapse.show,
+.navbar-expand-lg.navbar-light .navbar-collapse.collapsing,
+.navbar-expand-lg.navbar-light .collapse.navbar-collapse.show,
+.navbar-expand-lg.navbar-light .collapse.navbar-collapse.collapsing {
+  background: rgba(255, 255, 255, 0.98) !important;
+  background-color: rgba(255, 255, 255, 0.98) !important;
+}
+
+/* Target specific Bootstrap classes that might interfere */
+.navbar-expand-lg .navbar-collapse {
+  background: inherit !important;
+}
+
+.navbar-expand-lg.navbar-dark .navbar-collapse {
+  background: rgba(18, 20, 32, 0.98) !important;
+}
+
+.navbar-expand-lg.navbar-light .navbar-collapse {
+  background: rgba(255, 255, 255, 0.98) !important;
+}
